@@ -36,6 +36,7 @@ Local Solana SBF + Mollusk end-to-end prototype benchmarking the **Vector + PoKo
 
 ```bash
 export RUSTUP_TOOLCHAIN=1.100.1-x86_64-unknown-linux-gnu
-cd /workspace/pokos-vector-prototype/program && cargo-build-sbf
-cd /workspace/pokos-vector-prototype/harness && cargo test --release && cargo run --release --quiet
+# from the repository root
+(cd program && cargo-build-sbf)
+(cd harness && cargo test --release && cargo run --release --quiet)
 ```
